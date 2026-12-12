@@ -1,0 +1,177 @@
+{
+  "_comment": "Zeyl Rose / Light Pink application emoji manifest \u2014 auto-uploaded by tools/sync_emojis.py on startup.",
+  "SUCCESS": {
+    "name": "zeyl_tick",
+    "file": "assets/emojis/zeyl_tick.png",
+    "animated": false,
+    "fallback": "\ud83c\udf38"
+  },
+  "ERROR": {
+    "name": "zeyl_cross",
+    "file": "assets/emojis/zeyl_cross.png",
+    "animated": false,
+    "fallback": "\ud83e\udd40"
+  },
+  "INFO": {
+    "name": "zeyl_info",
+    "file": "assets/emojis/zeyl_info.png",
+    "animated": false,
+    "fallback": "\ud83e\ude77"
+  },
+  "LOADING": {
+    "name": "zeyl_loading",
+    "file": "assets/emojis/zeyl_loading.png",
+    "animated": false,
+    "fallback": "\u2728"
+  },
+  "MUSIC": {
+    "name": "zeyl_music",
+    "file": "assets/emojis/zeyl_music.png",
+    "animated": false,
+    "fallback": "\ud83c\udfb5"
+  },
+  "PLAYING": {
+    "name": "zeyl_music",
+    "file": "assets/emojis/zeyl_music.png",
+    "animated": false,
+    "fallback": "\ud83c\udfb6"
+  },
+  "HEART": {
+    "name": "zeyl_heart",
+    "file": "assets/emojis/zeyl_heart.png",
+    "animated": false,
+    "fallback": "\ud83e\ude77"
+  },
+  "BTN_PAUSE": {
+    "name": "zeyl_pause",
+    "file": "assets/emojis/zeyl_pause.png",
+    "animated": false,
+    "fallback": "\u23f8\ufe0f"
+  },
+  "BTN_RESUME": {
+    "name": "zeyl_play",
+    "file": "assets/emojis/zeyl_play.png",
+    "animated": false,
+    "fallback": "\u25b6\ufe0f"
+  },
+  "BTN_SKIP": {
+    "name": "zeyl_skip",
+    "file": "assets/emojis/zeyl_skip.png",
+    "animated": false,
+    "fallback": "\u23ed\ufe0f"
+  },
+  "BTN_STOP": {
+    "name": "zeyl_stop",
+    "file": "assets/emojis/zeyl_stop.png",
+    "animated": false,
+    "fallback": "\u23f9\ufe0f"
+  },
+  "BTN_LOOP": {
+    "name": "zeyl_loop",
+    "file": "assets/emojis/zeyl_loop.png",
+    "animated": false,
+    "fallback": "\ud83d\udd01"
+  },
+  "BTN_AUTOPLAY": {
+    "name": "zeyl_autoplay",
+    "file": "assets/emojis/zeyl_autoplay.png",
+    "animated": false,
+    "fallback": "\u267e\ufe0f"
+  },
+  "SPOTIFY": {
+    "name": "zeyl_spotify",
+    "file": "assets/emojis/zeyl_spotify.png",
+    "animated": false,
+    "fallback": "\ud83c\udfa7"
+  },
+  "YOUTUBE": {
+    "name": "zeyl_youtube",
+    "file": "assets/emojis/zeyl_youtube.png",
+    "animated": false,
+    "fallback": "\u25b6\ufe0f"
+  },
+  "APPLE_MUSIC": {
+    "name": "zeyl_apple",
+    "file": "assets/emojis/zeyl_apple.png",
+    "animated": false,
+    "fallback": "\ud83c\udfb5"
+  },
+  "SOUNDCLOUD": {
+    "name": "zeyl_soundcloud",
+    "file": "assets/emojis/zeyl_soundcloud.png",
+    "animated": false,
+    "fallback": "\ud83d\udd0a"
+  },
+  "DOT": {
+    "name": "zeyl_dot",
+    "file": "assets/emojis/zeyl_dot.png",
+    "animated": false,
+    "fallback": "\ud83c\udf37"
+  },
+  "ARROW": {
+    "name": "zeyl_arrow",
+    "file": "assets/emojis/zeyl_arrow.png",
+    "animated": false,
+    "fallback": "\u203a"
+  },
+  "CAT_MUSIC": {
+    "name": "zeyl_music",
+    "file": "assets/emojis/zeyl_music.png",
+    "animated": false,
+    "fallback": "\ud83c\udfb5"
+  },
+  "CAT_CONFIG": {
+    "name": "zeyl_tool",
+    "file": "assets/emojis/zeyl_tool.png",
+    "animated": false,
+    "fallback": "\ud83c\udf80"
+  },
+  "CAT_INFO": {
+    "name": "zeyl_info",
+    "file": "assets/emojis/zeyl_info.png",
+    "animated": false,
+    "fallback": "\ud83e\ude77"
+  },
+  "CAT_UTILITY": {
+    "name": "zeyl_utility",
+    "file": "assets/emojis/zeyl_utility.png",
+    "animated": false,
+    "fallback": "\u2728"
+  },
+  "ZEYL": {
+    "name": "zeyl_brand",
+    "file": "assets/emojis/zeyl_brand.png",
+    "animated": false,
+    "fallback": "\ud83c\udf38"
+  },
+  "LATENCY": {
+    "name": "zeyl_utility",
+    "file": "assets/emojis/zeyl_utility.png",
+    "animated": false,
+    "fallback": "\u2728"
+  },
+  "UPTIME": {
+    "name": "zeyl_music",
+    "file": "assets/emojis/zeyl_music.png",
+    "animated": false,
+    "fallback": "\ud83c\udf38"
+  },
+  "MYMUSIC": {
+    "name": "zeyl_music",
+    "file": "assets/emojis/zeyl_music.png",
+    "animated": false,
+    "fallback": "\ud83c\udfb6"
+  },
+  "WAITING": {
+    "name": "zeyl_info",
+    "file": "assets/emojis/zeyl_info.png",
+    "animated": false,
+    "fallback": "\ud83e\ude77"
+  },
+  "CROWN": {
+    "name": "zeyl_crown",
+    "file": "assets/emojis/zeyl_crown.png",
+    "animated": false,
+    "fallback": "\ud83d\udc51"
+  }
+}

@@ -1,0 +1,237 @@
+/**
+ * Project: Zeyl
+ * Author: holdsworld (v e x o)
+ * Organization: FerenX Development
+ * GitHub: https://github.com/sliceisop-j4l6
+ * License: Custom
+ *
+ * © 2026 FerenX Development. All rights reserved.
+ */
+
+/* Design tokens — Rose & Light Pink velvet palette for Zeyl */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --bg-void:      #1a0b12;
+  --bg-deep:      #240f19;
+  --bg-panel:     #2e1421;
+  --bg-panel-2:   #3a1a2a;
+  --bg-hover:     #4a2135;
+
+  --line:         rgba(251, 207, 232, 0.16);
+  --line-strong:  rgba(251, 207, 232, 0.34);
+
+  --text-hi:      #fff5f8;
+  --text-mid:     #fbcfe8;
+  --text-low:     #c98aa6;
+
+  --accent:       #f472b6;
+  --accent-hi:    #fbcfe8;
+  --pink:         #fda4af;
+  --pink-hi:      #ffe4e6;
+
+  --success:      #86efac;
+  --danger:       #fca5a5;
+  --warn:         #fde68a;
+
+  --radius-sm:    8px;
+  --radius-md:    14px;
+  --radius-lg:    22px;
+
+  --shadow-glow:  0 0 42px rgba(244, 114, 182, 0.22);
+  --shadow-card:  0 8px 30px rgba(18, 5, 12, 0.50);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Inter', -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-void);
+  color: var(--text-hi);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 820px 520px at 15% -5%, rgba(244, 114, 182, 0.18), transparent 60%),
+    radial-gradient(ellipse 720px 600px at 100% 10%, rgba(253, 164, 175, 0.14), transparent 55%),
+    radial-gradient(ellipse 900px 700px at 50% 120%, rgba(225, 29, 72, 0.12), transparent 60%);
+  background-attachment: fixed;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--bg-panel-2); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--bg-hover); }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* rose petal ambience */
+.petal-field {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+.petal {
+  position: absolute;
+  top: -5%;
+  font-size: 14px;
+  opacity: 0.55;
+  color: var(--pink-hi);
+  animation: petal-fall linear infinite;
+  will-change: transform;
+}
+@keyframes petal-fall {
+  0%   { transform: translate(0, -10vh) rotate(0deg); opacity: 0; }
+  8%   { opacity: 0.55; }
+  92%  { opacity: 0.4; }
+  100% { transform: translate(var(--drift, 40px), 110vh) rotate(340deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .petal { animation: none; display: none; }
+}
+
+/* buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  background: var(--bg-panel-2);
+  color: var(--text-hi);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:hover { background: var(--bg-hover); transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+.btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent), var(--pink));
+  border: none;
+  color: #1a0b12;
+  box-shadow: 0 4px 20px rgba(244, 114, 182, 0.38);
+}
+.btn-primary:hover { box-shadow: 0 6px 26px rgba(244, 114, 182, 0.55); }
+
+.btn-icon {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+}
+.btn-icon.lg { width: 60px; height: 60px; }
+
+.btn-danger { border-color: rgba(252, 165, 165, 0.4); }
+.btn-danger:hover { background: rgba(252, 165, 165, 0.12); }
+
+/* cards / panels */
+.card {
+  background: linear-gradient(180deg, var(--bg-panel), var(--bg-deep));
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-low);
+}
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; margin: 0; }
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(244, 114, 182, 0.16);
+  color: var(--accent-hi);
+  border: 1px solid rgba(244, 114, 182, 0.30);
+}
+.badge.live { background: rgba(134, 239, 172, 0.12); color: var(--success); border-color: rgba(134, 239, 172, 0.25); }
+.badge.live::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 8px var(--success);
+  animation: pulse-dot 1.6s ease-in-out infinite;
+}
+@keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+/* toast */
+#toast-root {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.toast {
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  background: var(--bg-panel-2);
+  border: 1px solid var(--line-strong);
+  box-shadow: var(--shadow-card);
+  font-size: 14px;
+  font-weight: 500;
+  animation: toast-in 0.25s ease;
+  max-width: 320px;
+}
+.toast.error { border-color: rgba(252, 165, 165, 0.4); color: var(--danger); }
+.toast.success { border-color: rgba(134, 239, 172, 0.4); color: var(--success); }
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px 24px 32px;
+  font-size: 12px;
+  color: var(--text-low);
+  position: relative;
+  z-index: 1;
+}
+.site-footer a { color: var(--accent-hi); }
+.site-footer a:hover { text-decoration: underline; }
+
+/**
+ * Project: Zeyl
+ * Author: holdsworld (v e x o)
+ * Organization: FerenX Development
+ * GitHub: https://github.com/sliceisop-j4l6
+ * License: Custom
+ *
+ * © 2026 FerenX Development. All rights reserved.
+ */
