@@ -80,7 +80,7 @@ On startup, Zeyl initializes `zeyl.db`, syncs its Rose / Light Pink application 
 Need help or want to join the community?
 
 - Support Server: **https://dsc.gg/vestrlbot**
-
+- Orignal bot source credits to their respective owners
 ## Credits
 
 - **Project:** Zeyl
